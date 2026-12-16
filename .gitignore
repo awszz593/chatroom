@@ -1,0 +1,48 @@
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- Logs ---
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# --- Node ---
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+coverage/
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# --- Java / Gradle ---
+target/
+out/
+*.class
+.gradle/
+
+# --- Go / Rust ---
+bin/
+pkg/
+target/
+
+# --- Misc ---
+*.tmp
+.idea/
+*.swp
