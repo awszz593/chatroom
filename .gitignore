@@ -5,18 +5,20 @@ Thumbs.db
 !.vscode/settings.json
 !.vscode/extensions.json
 
+# --- 构建产物 ---
+build/
+*.o
+*.a
+*.so
+chatroom
+
 # --- Logs ---
 *.log
-npm-debug.log*
-yarn-error.log*
+logs/
 
 # --- Node ---
 node_modules/
 dist/
-build/
-.next/
-.nuxt/
-coverage/
 .env
 .env.*
 !.env.example
@@ -26,21 +28,11 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
-env/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
 
-# --- Java / Gradle ---
-target/
-out/
-*.class
-.gradle/
-
-# --- Go / Rust ---
-bin/
-pkg/
-target/
+# --- 调试产物 ---
+*.core
+core.*
+vgcore.*
 
 # --- Misc ---
 *.tmp
