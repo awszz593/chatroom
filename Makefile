@@ -1,11 +1,10 @@
-# chatroom —— Linux 多线程/多进程网络聊天室
-# 目标等级：良（自查表第 1-14 项）
+# chatroom —— Linux 多线程网络聊天室
 CC      := gcc
 CFLAGS  := -std=c11 -Wall -Wextra -O2 -g -Iinclude -D_GNU_SOURCE
 LDFLAGS :=
 LDLIBS  := -pthread
 
-# 第 11 项 图形界面：make TUI=1 启用 ncurses（需 libncurses-dev）
+# 图形界面：make TUI=1 启用 ncurses（需 libncurses-dev）
 TUI     ?= 0
 ifeq ($(TUI),1)
 CFLAGS  += -DWITH_TUI

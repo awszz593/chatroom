@@ -1,7 +1,7 @@
 #ifndef CHATROOM_LOCK_H
 #define CHATROOM_LOCK_H
 
-/* 第 7 项 同步机制：互斥锁 / 自旋锁的薄封装，
+/* 同步机制：互斥锁 / 自旋锁的薄封装，
  * 统一加解锁语义，便于替换实现与统计。 */
 
 #include <pthread.h>

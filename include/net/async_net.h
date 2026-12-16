@@ -1,8 +1,8 @@
 #ifndef CHATROOM_ASYNC_NET_H
 #define CHATROOM_ASYNC_NET_H
 
-/* 第 5 项 异步网络：单线程事件循环（select / poll）。
- * 注：epoll 属"优"级（第 16 项），本阶段不实现。 */
+/* 异步网络：单线程事件循环（select / poll）。
+ * 注：epoll 属"优"级，本阶段不实现。 */
 
 typedef struct cr_aenet cr_aenet_t;
 

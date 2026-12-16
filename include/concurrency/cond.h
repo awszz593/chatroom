@@ -1,7 +1,7 @@
 #ifndef CHATROOM_COND_H
 #define CHATROOM_COND_H
 
-/* 第 8 项 同步机制：条件变量封装。
+/* 同步机制：条件变量封装。
  * 典型用途：任务队列空/满时 worker 挂起、连接池回收线程等待。 */
 
 #include <pthread.h>

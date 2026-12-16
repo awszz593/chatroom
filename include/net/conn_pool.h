@@ -1,7 +1,7 @@
 #ifndef CHATROOM_CONN_POOL_H
 #define CHATROOM_CONN_POOL_H
 
-/* 第 6 项 连接池；第 13 项 线程安全设计；第 14 项 互斥避免竞态。
+/* 连接池；线程安全设计；互斥避免竞态。
  * 设计要点见 docs/design.md 第 4 节：
  *   - 池锁只保护结构，不在锁内做网络 I/O
  *   - 每个连接自带细粒度锁

@@ -1,7 +1,7 @@
 #ifndef CHATROOM_SYNC_NET_H
 #define CHATROOM_SYNC_NET_H
 
-/* 第 4 项 同步网络：阻塞式 socket 封装。
+/* 同步网络：阻塞式 socket 封装。
  * 统一处理 EINTR 重试、短读短写、SIGPIPE 抑制。 */
 
 #include <sys/socket.h>

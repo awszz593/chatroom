@@ -1,7 +1,7 @@
 #ifndef CHATROOM_HEARTBEAT_H
 #define CHATROOM_HEARTBEAT_H
 
-/* 第 12 项 延时代码：心跳机制 + 人为延时模拟。
+/* 延时代码：心跳机制 + 人为延时模拟。
  * - 心跳：定时向空闲连接发 PING，超时无 PONG 则断开
  * - 延时：simulate_latency_ms 用于演示弱网下的表现 */
 

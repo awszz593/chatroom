@@ -1,6 +1,6 @@
 #include "net/conn_pool.h"
 
-/* TODO: 第 6 / 13 / 14 项 连接池实现
+/* TODO: 连接池实现
  * 要点：
  *   - acquire/release/reap/find 全部持池锁；锁内不做网络 I/O
  *   - 每个 conn 自带 pthread_mutex_t，写缓冲只在其自身锁内修改

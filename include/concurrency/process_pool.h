@@ -1,7 +1,7 @@
 #ifndef CHATROOM_PROCESS_POOL_H
 #define CHATROOM_PROCESS_POOL_H
 
-/* 第 3 项 多进程 + 第 10 项 进程池。
+/* 多进程 + 进程池。
  * 结构：父进程 fork N 个子进程，共享监听 socket，
  *       父进程通过 SIGCHLD 回收，子进程异常退出时补派新进程。 */
 

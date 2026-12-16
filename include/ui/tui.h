@@ -1,7 +1,7 @@
 #ifndef CHATROOM_TUI_H
 #define CHATROOM_TUI_H
 
-/* 第 11 项 图形界面：基于 ncurses 的终端界面。
+/* 图形界面：基于 ncurses 的终端界面。
  * 未定义 WITH_TUI 时全部退化为空实现，保证无 ncurses 环境也能编译。 */
 
 /* TODO: 初始化界面（initscr、颜色、三区布局） */

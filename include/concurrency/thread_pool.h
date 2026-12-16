@@ -1,7 +1,7 @@
 #ifndef CHATROOM_THREAD_POOL_H
 #define CHATROOM_THREAD_POOL_H
 
-/* 第 2 项 多线程 + 第 9 项 线程池。
+/* 多线程 + 线程池。
  * 结构：任务队列 + N 个 worker + 互斥锁/条件变量。
  * 服务端把"新连接"或"待处理消息"作为任务投递。 */
 

@@ -15,7 +15,7 @@ typedef enum {
     CR_MSG_JOIN,          /* C->S 进入房间 */
     CR_MSG_LEAVE,         /* C->S 离开房间 */
     CR_MSG_USERLIST,      /* S->C 在线列表 */
-    CR_MSG_PING,          /* 双向 心跳请求（第 12 项） */
+    CR_MSG_PING,          /* 双向 心跳请求 */
     CR_MSG_PONG,          /* 双向 心跳响应 */
     CR_MSG_QUIT,          /* C->S 主动退出 */
     CR_MSG_ERROR          /* S->C 错误提示 */
